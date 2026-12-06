@@ -58,7 +58,7 @@
         layer_1 {
             display-name = "SNP";
             bindings = <
-&bt BT_CLR  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &studio_unlock  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp F5  &kp F11  &kp F12  &trans  &trans  &trans  &scrl_inv_tog  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &aml_tog  &trans  &trans  &trans  &trans  &trans  &kp PERIOD  &kp EQUAL  &mkp MB4  &mkp MB5  &mkp MB1  &mkp MB3  &mkp MB2  &kp INTERNATIONAL_1  &cpi_inc  &trans  &trans  &kp K_CUT  &kp K_COPY  &trans  &trans  &kp NON_US_BACKSLASH  &cpi_dec  &trans  &tog 3  &kp K_PASTE  &trans  &trans  &trans  &kp PRINTSCREEN  &kp LC(LS(M))  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&bt BT_CLR  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &studio_unlock  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp F5  &kp F11  &kp F12  &trans  &trans  &trans  &scrl_inv_tog  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &aml_tog  &trans  &trans  &trans  &kp LC(KP_NUMBER_0)  &kp LC(KP_MINUS)  &kp LC(KP_PLUS)  &trans  &mkp MB4  &mkp MB5  &mkp MB1  &mkp MB3  &mkp MB2  &kp INTERNATIONAL_1  &cpi_inc  &trans  &trans  &kp K_CUT  &kp K_COPY  &trans  &trans  &kp NON_US_BACKSLASH  &cpi_dec  &trans  &tog 3  &kp K_PASTE  &trans  &trans  &trans  &kp PRINTSCREEN  &kp LC(LS(M))  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
